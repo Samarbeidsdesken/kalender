@@ -71,6 +71,24 @@
         "text": "her er mer tekst"
       },
       "group": "info"
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "7",
+        "day": "7"
+      },
+      "text": {
+        "headline": "Yo man",
+        "text": ""
+      },
+      "group": "Verksted"
     }
   ]
 }
