@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/06/RIKSREVISOR-KARL-EIRIK-SCHJOTT-PEDERSEN-7_bdbb237b-ebc5-465b-b63d-ab22434b6959-scaled.jpg",
+        "credit": "Foto: NRK",
+        "caption": "Karl Eirik",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "8",
+        "day": "8"
+      },
+      "text": {
+        "headline": "Test1",
+        "text": "Dette er en tekst"
+      },
+      "group": "Hendelser"
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "10",
+        "day": "10"
+      },
+      "text": {
+        "headline": "Test2",
+        "text": "Mer tekst"
+      },
+      "group": "Verksted"
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "8",
+        "day": "8"
+      },
+      "text": {
+        "headline": "Heihei",
+        "text": "oioioioioi"
+      },
+      "group": "Nyttig"
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/06/Hardanger-folkeblad-flyktningar-bekjert.jpg",
+        "credit": "",
+        "caption": "Yo man",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "7",
+        "day": "7"
+      },
+      "text": {
+        "headline": "Nytt innhold",
+        "text": "her er mer tekst"
+      },
+      "group": "info"
+    }
+  ]
+}

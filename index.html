@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="no"  xml:lang="no" xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta charset = "UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tidslinje</title>
+    <link title="timeline-styles" rel="stylesheet" href="timeline3/css/timeline.css">
+    <script src="timeline3/js/timeline.js"></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
+ </head>
+ <body>
+
+  <div id='timeline-embed' style="width: 100%; height: 800px; default_bg-color: grey; background-color: grey"></div>
+  
+  <script type="text/javascript">
+      var timestamp = new Date().getTime();
+      var timeline_url = "kalenderdata.json?t=" + timestamp;
+
+      fetch(timeline_url)
+          .then(response => response.json())
+          .then(data => {
+              let today = new Date();
+              today.setHours(0, 0, 0, 0);
+
+              // Hjelpefunksjon for å nøyaktig oversette TimelineJS-datoer til ekte dato-objekter
+              function getEventDate(event) {
+                  let year = parseInt(event.start_date.year) || 1970;
+                  // TimelineJS bruker måned 1-12, mens JavaScript Date bruker 0-11
+                  let month = event.start_date.month ? parseInt(event.start_date.month) - 1 : 0;
+                  let day = event.start_date.day ? parseInt(event.start_date.day) : 1;
+                  return new Date(year, month, day);
+              }
+
+              if (data.events && data.events.length > 0) {
+                  // 1. Sorterer dataene kronologisk på forhånd! (Veldig viktig)
+                  data.events.sort((a, b) => getEventDate(a) - getEventDate(b));
+
+                  let targetIndex = 0;
+                  let smallestDiff = Infinity;
+                  let offset = data.title ? 1 : 0;
+
+                  // 2. Går gjennom den nå sorterte listen for å finne nærmeste fremtidige/dagens hendelse
+                  data.events.forEach((event, index) => {
+                      let eventDate = getEventDate(event);
+                      let diff = eventDate.getTime() - today.getTime();
+                      
+                      // Treffer hendelser som skjer i dag eller i fremtiden
+                      if (diff >= 0 && diff < smallestDiff) {
+                          smallestDiff = diff;
+                          targetIndex = index + offset;
+                      }
+                  });
+
+                  // 3. Fallback: Hvis alle hendelser ligger i fortiden, vis den aller siste (nyeste) hendelsen
+                  if (smallestDiff === Infinity) {
+                      targetIndex = data.events.length - 1 + offset;
+                  }
+
+                  var options1 = {
+                      language: "no",
+                      timenav_position: "top",
+                      height: 900,
+                      timenav_height_percentage: 30,
+                      scale_factor: 3,
+                      start_at_end: false,
+                      font: "playfair",
+                      start_at_slide: targetIndex // Nå stemmer dette tallet med tidslinjen
+                  };
+
+                  window.timeline = new TL.Timeline('timeline-embed', data, options1);
+              }
+          })
+          .catch(error => {
+              console.error("Kunne ikke laste kalenderdata:", error);
+          });
+  </script>
+      <br/>
+</body>
+</html>    
+
+
+
+<!--https://timeline.knightlab.com/docs/options.html-->
