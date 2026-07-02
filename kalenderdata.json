@@ -2,9 +2,9 @@
   "events": [
     {
       "media": {
-        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/06/RIKSREVISOR-KARL-EIRIK-SCHJOTT-PEDERSEN-7_bdbb237b-ebc5-465b-b63d-ab22434b6959-scaled.jpg",
-        "credit": "Foto: NRK",
-        "caption": "Karl Eirik",
+        "url": "",
+        "credit": "",
+        "caption": "",
         "thumbnail": ""
       },
       "start_date": {
@@ -13,10 +13,10 @@
         "day": "8"
       },
       "text": {
-        "headline": "Test1",
-        "text": "Dette er en tekst"
+        "headline": "Slik knar du saker ut av Samarbeidsdeskens pakker",
+        "text": ""
       },
-      "group": "Hendelser"
+      "group": "Verksted"
     },
     {
       "media": {
