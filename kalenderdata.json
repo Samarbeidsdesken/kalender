@@ -16,7 +16,10 @@
         "headline": "Slik knar du saker ut av Samarbeidsdeskens pakker",
         "text": ""
       },
-      "group": "Verksted"
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
     },
     {
       "media": {
@@ -27,54 +30,21 @@
       },
       "start_date": {
         "year": "2026",
-        "month": "10",
-        "day": "10"
-      },
-      "text": {
-        "headline": "Test2",
-        "text": "Mer tekst"
-      },
-      "group": "Verksted"
-    },
-    {
-      "media": {
-        "url": "",
-        "credit": "",
-        "caption": "",
-        "thumbnail": ""
-      },
-      "start_date": {
-        "year": "2025",
         "month": "8",
         "day": "8"
       },
       "text": {
-        "headline": "Heihei",
-        "text": "oioioioioi"
+        "headline": "Slik når jeg de unge",
+        "text": "Xueqi Pang er journalist og sosiale medier-reporter i VG. Hun jobber spesielt med å nå unge målgrupper, og er opptatt av å finne unge kilder og vinklinger som engasjerer unge. I dag deler hun sine beste tips for hvordan lokalaviser kan nå flere unge. Kl. 13:30-14:00."
       },
-      "group": "Nyttig"
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
     },
     {
       "media": {
-        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/06/Hardanger-folkeblad-flyktningar-bekjert.jpg",
-        "credit": "",
-        "caption": "Yo man",
-        "thumbnail": ""
-      },
-      "start_date": {
-        "year": "2028",
-        "month": "7",
-        "day": "7"
-      },
-      "text": {
-        "headline": "Nytt innhold",
-        "text": "her er mer tekst"
-      },
-      "group": "info"
-    },
-    {
-      "media": {
-        "url": "",
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/07/Camping_Foto-Petter-Strom-NRK-scaled.jpg",
         "credit": "",
         "caption": "",
         "thumbnail": ""
@@ -85,10 +55,13 @@
         "day": "7"
       },
       "text": {
-        "headline": "Yo man helt nytt innhold",
-        "text": "Funker dette?"
+        "headline": "<a href='https://samarbeidsdesken.no/2026/07/01/hvor-kom-campinggjestene-fra-i-fjor/'>Hvor kom campinggjestene fra?</a>",
+        "text": "Campingstatistikk per kommune i 2025"
       },
-      "group": "Verksted"
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
     }
   ]
 }

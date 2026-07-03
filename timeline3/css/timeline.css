@@ -1740,7 +1740,7 @@
   transition-timing-function: cubic-bezier(0.77, 0, 0.175, 1);
 }
 .tl-timegroup .tl-timegroup-message {
-  color: #e0e0e0;
+  color: #000000;
   text-shadow: #FFF 0px 2px 2px;
   margin-left: 80px;
 }
