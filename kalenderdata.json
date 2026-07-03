@@ -62,6 +62,510 @@
       "background": {
         "color": "#4e7fc0"
       }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "6",
+        "day": "6"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2026/06/17/fire-av-ti-flyktninger-gar-rett-ut-i-jobb/'>Flere flyktninger får jobb</a>",
+        "text": "Datapakke om introduksjonsprogrammet for flyktninger"
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "6",
+        "day": "6"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2026/06/04/sjekk-din-kommune-her-kan-du-drikke-ol-under-fotball-vm-2/'>Disse kommunene åpner ølkranene under VM</a>",
+        "text": "Datapakke om VM-skjenking i samarbeid med NRK."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/SITATER-2-stillbilde_d353ee37-5e85-4275-b612-67a248a102e3.png",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "5",
+        "day": "5"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2026/05/22/faerre-selvmord-i-2025/'>Færre selvmord i 2025</a>",
+        "text": "Oppdaterte selvmordstall."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/Naturskader_Foto-Arne-Hjorth-Johansen.png",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "4",
+        "day": "4"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2026/04/21/naturskader-koster/'>Dette koster naturskadene</a>",
+        "text": "Oppdaterte tall fra forsikringsbransjen."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "4",
+        "day": "4"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2026/04/13/drivstoffguiden/'>Drivstoffguiden</a>",
+        "text": "Hvor mange kjører bil med fossilt brensel? Hvor mange har elbil i din kommune? Og – hvor langt kjører bilene?"
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/DSC07749-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "1",
+        "day": "1"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2026/01/29/norske-bonder/'>Norske bønder</a>",
+        "text": "Statistikk om norsk landbruk og de som driver der."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/IMG_0681_85264840-ab08-45ec-8996-c8b0d0f253d9-scaled.jpeg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "3",
+        "day": "3"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2026/01/19/helsependlere/'>Helsependlerne</a>",
+        "text": "Hvor sårbare er lokalt helsevesen dersom veiene stenges?"
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "8",
+        "day": "8"
+      },
+      "text": {
+        "headline": "ADHD-medisinering i kommunene",
+        "text": "Nye data om forskjeller i Helse-Norge."
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "8",
+        "day": "8"
+      },
+      "text": {
+        "headline": "Vi lanserer Tilsynsbasen",
+        "text": "Dypdykk i data hos Arbeidstilsynet"
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "12",
+        "day": "12"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/anmeldte-lovbrudd/'>Anmeldte lovbrudd</a>",
+        "text": "Samarbeidsdesken har samlet inn tall for anmeldte lovbrudd i norske kommuner."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/TSL_Edith-og-Magdalena-36-20260310-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "12",
+        "day": "12"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/eldrebolgen-og-vikarer-pa-sykehjem/'>Eldrebølgen og vikarer på sykehjem</a>",
+        "text": "Eldrebølgen er en varslet krise. Det fødes langt færre barn i hele landet, og de eldre lever stadig lenger."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/TSL_Edith-og-Magdalena-36-20260310-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "8",
+        "day": "8"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/eldrebolgen-og-vikarer-pa-sykehjem/'>Farlig å bli gammel på bygda</a>",
+        "text": "Eldre på bygda har høyere dødelighet om de blir skrevet ut til en kommune under press. Eldre som bor i kommuner med færre enn 10 000 innbyggere er spesielt utsatt,"
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "11",
+        "day": "11"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/11/20/unge-ufore/'>Unge uføre</a>",
+        "text": "Tall fra SSB viser at de uten videregående utdanning oftere blir uføretrygdet enn de som har høyere utdanning."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/Sequence-02.00_00_15_19.Still004_1a036660-7de2-4c9d-98fc-b598d806459c.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "10",
+        "day": "10"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/10/16/valget-2025/'>Valget 2025: Flere unge stemte</a>",
+        "text": "Den største økningen var blant menn mellom 22 og 25 år, hvor valgdeltakelsen økte med 12 prosentpoeng."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/VIS06213_5841b292-12bd-4424-af34-f7a1c1f0119a-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "6",
+        "day": "6"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/10/16/valget-2025/'>Se valgstatistikk fra Kommune-Norge</a>",
+        "text": "Ved forrige stortingsvalg var selv 94 år gamle menn flinkere til å stemme enn unge menn."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "5",
+        "day": "5"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/05/22/tilrettelagt-opplaering-og-autisme/'>Tilrettelagt opplæring og autisme</a>",
+        "text": "Mangedobling i autismediagnoser blant barn. Hvordan takler din kommune det?"
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/IMG_8711_34a032bc-4715-42eb-aa2e-28a59fa7003f-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "4",
+        "day": "4"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/04/01/ungdomskriminalitet/'>Ungdomskriminaliteten øker</a>",
+        "text": "Samtlige politidistrikt har de siste årene registrert en økning i antall anmeldelser for lovbrudd begått av unge under 18 år."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/Mykyta-Shentiabin-097-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "1",
+        "day": "1"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/01/30/flyktninger-fra-ukraina/'>Flyktninger fra Ukraina</a>",
+        "text": "Oppdatert statistikk om ukrainere i Norge."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/Mykyta-Shentiabin-097-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2024",
+        "month": "4",
+        "day": "4"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2025/01/30/flyktninger-fra-ukraina/'>Flyktninger fra Ukraina</a>",
+        "text": "Statistikk om hvor mange ukrainere norske kommuner har tatt imot."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/1edff8bc-a696-40dd-af78-04accf111f5a_b6a55d71-d0e2-4ee8-9845-64958ee960f5.jpeg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2024",
+        "month": "12",
+        "day": "12"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2024/12/12/utdelinger-fra-kulturminnefondet/'>Utdelinger fra Kulturminnefondet</a>",
+        "text": "Her er oversikten over hvem som har fått penger fra fondet siden 2022."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/feb89ee1-557b-47a2-b110-773cdb1efb80_ce06678d-dbd1-44d5-a47e-6da2f2d09ed0-scaled.jpeg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2024",
+        "month": "11",
+        "day": "11"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2024/11/26/usikret-gjeld/'>Nordmenns usikrede gjeld</a>",
+        "text": "Hvor i landet låner vi mest? Hva bruker vi pengene på? Hva gjør gjeld med livskvaliteten vår? Og – hvordan kommer man seg ut av økonomiske problemer?"
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/feb89ee1-557b-47a2-b110-773cdb1efb80_ce06678d-dbd1-44d5-a47e-6da2f2d09ed0-scaled.jpeg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2025",
+        "month": "11",
+        "day": "11"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2024/11/26/usikret-gjeld/'>Nordmenns usikrede gjeld</a>",
+        "text": "Oppdatert gjeldsstatistikk"
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/1737830133-artikkel_lotto_250125.avif",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2024",
+        "month": "6",
+        "day": "6"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2024/06/20/lotto-regnskapet/'>Lotto-regnskapet</a>",
+        "text": "Lotto-statistikk for alle kommuner 2017-2024."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/Stower_Titanic-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2024",
+        "month": "6",
+        "day": "6"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2024/06/20/titanic-sank/'>Titanics norske passasjerer</a>",
+        "text": "Disse 31 nordmennene opplevde verdens mest kjente forlis."
+      },
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
     }
   ]
 }
