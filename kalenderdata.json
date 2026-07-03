@@ -566,6 +566,216 @@
       "background": {
         "color": "#4e7fc0"
       }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "1",
+        "day": "6"
+      },
+      "text": {
+        "headline": "Eldrebølgen og Datawrapper",
+        "text": ""
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "3",
+        "day": "24"
+      },
+      "text": {
+        "headline": "Bruk miljøinformasjonsloven",
+        "text": ""
+      },
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "2",
+        "day": "3"
+      },
+      "text": {
+        "headline": "Bondepakken II",
+        "text": ""
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "2",
+        "day": "5"
+      },
+      "text": {
+        "headline": "Bondepakken III",
+        "text": ""
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "2",
+        "day": "10"
+      },
+      "text": {
+        "headline": "Bondepakken IV",
+        "text": ""
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "3",
+        "day": "3"
+      },
+      "text": {
+        "headline": "Landbruk og sårbarhet",
+        "text": ""
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "3",
+        "day": "10"
+      },
+      "text": {
+        "headline": "Legemangel i distriktene",
+        "text": ""
+      },
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "3",
+        "day": "16"
+      },
+      "text": {
+        "headline": "Kostra-knuseren",
+        "text": "KI-verktøy som hjelper deg å forstå og finne saker i Kostra-tallene."
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "3",
+        "day": "17"
+      },
+      "text": {
+        "headline": "Klimaverksted",
+        "text": "Sted: Media City Bergen. Ledet av Frode Bjerkestrand."
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "3",
+        "day": "27"
+      },
+      "text": {
+        "headline": "Bønder og økonomi",
+        "text": "Møte i Trøndelag med lokale aviser."
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
     }
   ]
 }
