@@ -776,6 +776,27 @@
       "background": {
         "color": "#4e7fc0"
       }
+    },
+    {
+      "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/08/klasse-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "8",
+        "day": "11"
+      },
+      "text": {
+        "headline": "<a href='https://samarbeidsdesken.no/2026/08/11/slik-fordeler-kjonnene-seg-i-videregaende-skole/' target='_parent'>Kjønnsfordeling på videregående</a>",
+        "text": "Historiske tall fra 2012 til 2026"
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
     }
   ]
 }
