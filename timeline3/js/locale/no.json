@@ -2,18 +2,18 @@
     "lang": "no", 
     "date": {
         "month_abbr": [
-            "Jan.", 
-            "Feb.", 
-            "Mars", 
-            "Apr.", 
-            "Mai", 
-            "Juni", 
-            "Juli", 
-            "Aug.", 
-            "Sep.", 
-            "Okt.", 
-            "Nov.", 
-            "Des."
+            "jan.", 
+            "feb.", 
+            "mars", 
+            "apr.", 
+            "mai", 
+            "juni", 
+            "juli", 
+            "aug.", 
+            "sep.", 
+            "okt.", 
+            "nov.", 
+            "des."
         ], 
         "day_abbr": [
             "Søn.", 
@@ -25,27 +25,27 @@
             "Lør."
         ], 
         "day": [
-            "Søndag", 
-            "Mandag", 
-            "Tirsdag", 
-            "Onsdag", 
-            "Torsdag", 
-            "Fredag", 
-            "Lørdag"
+            "søndag", 
+            "mandag", 
+            "tirsdag", 
+            "onsdag", 
+            "torsdag", 
+            "fredag", 
+            "lørdag"
         ], 
         "month": [
-            "Januar", 
-            "Februar", 
-            "Mars", 
-            "April", 
-            "Mai", 
-            "Juni", 
-            "Juli", 
-            "August", 
-            "September", 
-            "Oktober", 
-            "November", 
-            "Desember"
+            "januar", 
+            "februar", 
+            "mars", 
+            "april", 
+            "mai", 
+            "juni", 
+            "juli", 
+            "august", 
+            "september", 
+            "oktober", 
+            "november", 
+            "desember"
         ]
     }, 
     "api": {
