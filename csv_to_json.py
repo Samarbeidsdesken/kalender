@@ -55,7 +55,7 @@ def main(csv_filename,json_filename=None):
             json_row = {
                 'media': {},
                 'start_date': {},
-                #'end_date': {},
+                'end_date': {},
                 'text': {}
             }
             json_row['media']['url'] = csv_row['Media']
@@ -74,9 +74,9 @@ def main(csv_filename,json_filename=None):
             if csv_row['Display Date']:
                 json_row['start_date']['display_date'] = csv_row['Display Date']
 
-            #json_row['end_date']['year'] = csv_row['End Year']
-            #json_row['end_date']['month'] = csv_row['End Month']
-            #json_row['end_date']['day'] = csv_row['End Day']
+            json_row['end_date']['year'] = csv_row['End Year']
+            json_row['end_date']['month'] = csv_row['End Month']
+            json_row['end_date']['day'] = csv_row['End Day']
             if csv_row['Time']:
                 populate_time(csv_row['End Time'], json_row['end_date'])
             # type, group, background
