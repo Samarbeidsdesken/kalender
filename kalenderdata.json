@@ -10,16 +10,12 @@
       "start_date": {
         "year": "2026",
         "month": "8",
-        "day": "11",
-        "hour": 13,
-        "minute": 0,
-        "second": 0
+        "day": "11"
       },
       "text": {
         "headline": "Slik knar du saker ut av Samarbeidsdeskens pakker",
         "text": ""
       },
-      "display_date": "11. august 2026 kl. 13:00",
       "group": "Verksted",
       "background": {
         "color": "#4e7fc0"
@@ -831,6 +827,31 @@
         "text": "Hvordan går vi fram for å bruke pakkene fra Samarbeidsdesken? Og hvordan kan vi ta saken et steg videre? Therese Eskelund fra Østlands-posten og Kristine Holmelid fra SUJO deler sine tips. Klokken 14:00-14:45"
       },
       "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "9",
+        "day": "23",
+        "hour": 14,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Verksted: Slik knar du saker ut av Samarbeidsdeskens pakker",
+        "text": "Hvordan går vi fram for å bruke pakkene fra Samarbeidsdesken? Og hvordan kan vi ta saken et steg videre? Therese Eskelund fra Østlands-posten og Kristine Holmelid fra SUJO deler sine tips.\n\nBli med via Google Meet: https://meet.google.com/rat-meji-eqv\n"
+      },
+      "display_date": "23. september 2026 kl. 14:00",
+      "group": "",
       "background": {
         "color": "#4e7fc0"
       }
