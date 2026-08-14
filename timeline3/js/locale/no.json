@@ -62,17 +62,17 @@
         "swipe_to_navigate": "Sveip for å navigere<br><span class='tl-button'>OK</span>"
     }, 
     "dateformats": {
-        "full_long": "dddd',' d. mmm',' yyyy 'kl.' HH:MM", 
+        "full_long": "dddd d. mmm yyyy 'kl.' HH:MM", 
         "full_short": "d. mmm", 
         "full": "d. mmmm yyyy",
         "month_day": "d. mmmm",
         "month_day_short": "d. mmm",
         "month_short": "mmm", 
-        "time_no_seconds_small_date": "HH:MM'<br/><small>'d. mmmm',' yyyy'</small>'", 
+        "time_no_seconds_small_date": "HH:MM'<br/><small>'d. mmmm yyyy'</small>'", 
         "month": "mmmm yyyy", 
         "time_no_seconds_short": "HH:MM", 
         "time_short": "HH:MM:ss", 
         "year": "yyyy", 
-        "full_long_small_date": "HH:MM'<br/><small>'dddd',' d. mmm',' yyyy'</small>'"
+        "full_long_small_date": "HH:MM'<br/><small>'dddd d. mmm yyyy'</small>'"
     }
 }
