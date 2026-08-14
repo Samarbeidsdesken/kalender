@@ -34,12 +34,19 @@
         "day": "14",
         "hour": 13,
         "minute": 30,
-        "second": 0,
-        "display_date": "14. august 13:30 - 14:00"
+        "second": 0
       },
       "text": {
         "headline": "Slik når jeg de unge",
         "text": "Xueqi Pang er journalist og sosiale medier-reporter i VG. Hun jobber spesielt med å nå unge målgrupper, og er opptatt av å finne unge kilder og vinklinger som engasjerer unge. I dag deler hun sine beste tips for hvordan lokalaviser kan nå flere unge. Kl. 13:30-14:00."
+      },
+      "end_date": {
+        "year": "2026",
+        "month": "8",
+        "day": "15",
+        "hour": 14,
+        "minute": 0,
+        "second": 0
       },
       "group": "Nettmøte",
       "background": {
