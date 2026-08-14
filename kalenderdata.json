@@ -762,6 +762,33 @@
     },
     {
       "media": {
+        "url": "https://samarbeidsdesken.no/wp-content/uploads/2026/04/IMG_2682-scaled.jpg",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "5",
+        "day": "11"
+      },
+      "text": {
+        "headline": "Lokal & digital",
+        "text": "LLA arrangerer årets Lokal & digital-konferanse på Flesland i Bergen. Hovedtema for årets samling er KI i lokalavisene."
+      },
+      "end_date": {
+        "year": "2026",
+        "month": "6",
+        "day": "11"
+      },
+      "display_date": "11. mai 2026 - 11. juni 2026",
+      "group": "Konferanse",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
         "url": "",
         "credit": "",
         "caption": "",
