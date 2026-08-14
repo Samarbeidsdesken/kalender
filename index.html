@@ -58,10 +58,11 @@
                   if (smallestDiff === Infinity) {
                       targetIndex = data.events.length - 1 + offset;
                   }
-
+                
+                var sprakFil = "timeline3/js/locale/no.json?t=" + timestamp;
                 // 2. Endre options1 til å bruke variabelen i stedet for tekststrengen "no"
                 var options1 = {
-                    language: "no", // <-- Endringen skjer her
+                    language: sprakFil, // <-- Endringen skjer her
                     timenav_position: "top",
                     height: 900,
                     timenav_height_percentage: 30,
