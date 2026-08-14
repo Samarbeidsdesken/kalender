@@ -64,7 +64,9 @@
     "dateformats": {
         "full_long": "dddd',' d. mmm',' yyyy 'kl.' HH:MM", 
         "full_short": "d. mmm", 
-        "full": "d. mmmm',' yyyy", 
+        "full": "d. mmmm',' yyyy",
+        "month_day": "d. mmmm",
+        "month_day_short": "d. mmm",
         "month_short": "mmm", 
         "time_no_seconds_small_date": "HH:MM'<br/><small>'d. mmmm',' yyyy'</small>'", 
         "month": "mmmm yyyy", 
