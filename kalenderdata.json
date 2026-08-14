@@ -10,7 +10,10 @@
       "start_date": {
         "year": "2026",
         "month": "8",
-        "day": "11"
+        "day": "11",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
       },
       "text": {
         "headline": "Slik knar du saker ut av Samarbeidsdeskens pakker",
