@@ -71,9 +71,9 @@ def main(csv_filename, json_filename=None):
             if csv_row['Time']:
                 populate_time(csv_row['Time'], json_row['start_date'])
 
-            # Fanger opp manuelt satt Display Date fra regnearket
+            # Fanger opp manuelt satt Display Date fra regnearket (Endret til root-nivå)
             if csv_row.get('Display Date'):
-                json_row['start_date']['display_date'] = csv_row['Display Date']
+                json_row['display_date'] = csv_row['Display Date']
 
             # --- SLUTT DATO ---
             if csv_row['End Year'] or csv_row['End Time']:
@@ -107,19 +107,18 @@ def main(csv_filename, json_filename=None):
 
                 if samme_dato:
                     if csv_row['Time'] and csv_row['End Time'] and csv_row['Time'] != csv_row['End Time']:
-                        # Samme dag, ulik tid: "14. august 2026 kl. 13:30 - 14:00"
                         slutt_tid_ren = ":".join(csv_row['End Time'].split(":")[:2])
-                        json_row['start_date']['display_date'] = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid} - {slutt_tid_ren}"
+                        # Lagret på rot-nivået i stedet for i start_date
+                        json_row['display_date'] = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid} - {slutt_tid_ren}"
                         
-                        # Sletter slutt-dato slik at den ikke "dobbel-rendrer" visningen for korte timer
                         if 'end_date' in json_row:
                             del json_row['end_date']
                 else:
-                    # Ulik dag: "14. august 2026 kl. 13:30 - 15. august 2026 kl. 14:00"
                     start_str = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid}"
                     slutt_str = f"{csv_row['End Day']}. {slutt_mnd} {csv_row['End Year']}{slutt_tid}"
                     
-                    json_row['start_date']['display_date'] = f"{start_str} - {slutt_str}"
+                    # Lagret på rot-nivået i stedet for i start_date
+                    json_row['display_date'] = f"{start_str} - {slutt_str}"
 
             # type, group, background
             json_row['group'] = csv_row['Group']
@@ -137,7 +136,6 @@ def main(csv_filename, json_filename=None):
                 out['events'].append(json_row)
             
     if json_filename:
-        # Lagrer med trygg UTF-8 encoding for å håndtere norske tegn
         with open(json_filename, 'w', encoding="utf-8") as f_out:
             json.dump(out, f_out, indent=2, ensure_ascii=False)
     else:
