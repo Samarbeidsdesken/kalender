@@ -12,11 +12,6 @@
         "month": "8",
         "day": "11"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "Slik knar du saker ut av Samarbeidsdeskens pakker",
         "text": ""
@@ -39,15 +34,8 @@
         "day": "14",
         "hour": 13,
         "minute": 30,
-        "second": 0
-      },
-      "end_date": {
-        "year": "2026",
-        "month": "8",
-        "day": "14",
-        "hour": 14,
-        "minute": 0,
-        "second": 0
+        "second": 0,
+        "display_date": "14. august 13:30 - 14:00"
       },
       "text": {
         "headline": "Slik når jeg de unge",
@@ -70,11 +58,6 @@
         "month": "7",
         "day": "1"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/07/01/hvor-kom-campinggjestene-fra-i-fjor/' target='_parent'>Hvor kom campinggjestene fra?</a>",
         "text": "Campingstatistikk per kommune i 2025"
@@ -95,11 +78,6 @@
         "year": "2026",
         "month": "6",
         "day": "17"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/06/17/fire-av-ti-flyktninger-gar-rett-ut-i-jobb/' target='_parent'>Flere flyktninger får jobb</a>",
@@ -122,11 +100,6 @@
         "month": "6",
         "day": "4"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/06/04/sjekk-din-kommune-her-kan-du-drikke-ol-under-fotball-vm-2/' target='_parent'>Disse kommunene åpner ølkranene under VM</a>",
         "text": "Datapakke om VM-skjenking i samarbeid med NRK."
@@ -147,11 +120,6 @@
         "year": "2026",
         "month": "5",
         "day": "22"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/05/22/faerre-selvmord-i-2025/' target='_parent'>Færre selvmord i 2025</a>",
@@ -174,11 +142,6 @@
         "month": "4",
         "day": "21"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/04/21/naturskader-koster/' target='_parent'>Dette koster naturskadene</a>",
         "text": "Oppdaterte tall fra forsikringsbransjen."
@@ -199,11 +162,6 @@
         "year": "2026",
         "month": "4",
         "day": "13"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/04/13/drivstoffguiden/' target='_parent'>Drivstoffguiden</a>",
@@ -226,11 +184,6 @@
         "month": "1",
         "day": "29"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/01/29/norske-bonder/' target='_parent'>Norske bønder</a>",
         "text": "Statistikk om norsk landbruk og de som driver der."
@@ -251,11 +204,6 @@
         "year": "2026",
         "month": "3",
         "day": "19"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/01/19/helsependlere/' target='_parent'>Helsependlerne</a>",
@@ -278,11 +226,6 @@
         "month": "8",
         "day": "18"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "Medisinering i kommunene",
         "text": "Nye data om forskjeller i Helse-Norge."
@@ -303,11 +246,6 @@
         "year": "2026",
         "month": "8",
         "day": "25"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "Vi lanserer Tilsynsbasen",
@@ -330,11 +268,6 @@
         "month": "12",
         "day": "19"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/anmeldte-lovbrudd/' target='_parent'>Anmeldte lovbrudd</a>",
         "text": "Samarbeidsdesken har samlet inn tall for anmeldte lovbrudd i norske kommuner."
@@ -355,11 +288,6 @@
         "year": "2025",
         "month": "12",
         "day": "19"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/eldrebolgen-og-vikarer-pa-sykehjem/' target='_parent'>Eldrebølgen og vikarer på sykehjem</a>",
@@ -382,11 +310,6 @@
         "month": "8",
         "day": "29"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/eldrebolgen-og-vikarer-pa-sykehjem/' target='_parent'>Farlig å bli gammel på bygda</a>",
         "text": "Eldre på bygda har høyere dødelighet om de blir skrevet ut til en kommune under press. Eldre som bor i kommuner med færre enn 10 000 innbyggere er spesielt utsatt,"
@@ -407,11 +330,6 @@
         "year": "2025",
         "month": "11",
         "day": "20"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/11/20/unge-ufore/' target='_parent'>Unge uføre</a>",
@@ -434,11 +352,6 @@
         "month": "10",
         "day": "16"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/10/16/valget-2025/' target='_parent'>Valget 2025: Flere unge stemte</a>",
         "text": "Den største økningen var blant menn mellom 22 og 25 år, hvor valgdeltakelsen økte med 12 prosentpoeng."
@@ -459,11 +372,6 @@
         "year": "2025",
         "month": "6",
         "day": "26"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/10/16/valget-2025/' target='_parent'>Se valgstatistikk fra Kommune-Norge</a>",
@@ -486,11 +394,6 @@
         "month": "5",
         "day": "22"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/05/22/tilrettelagt-opplaering-og-autisme/' target='_parent'>Tilrettelagt opplæring og autisme</a>",
         "text": "Mangedobling i autismediagnoser blant barn. Hvordan takler din kommune det?"
@@ -511,11 +414,6 @@
         "year": "2025",
         "month": "4",
         "day": "1"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/04/01/ungdomskriminalitet/' target='_parent'>Ungdomskriminaliteten øker</a>",
@@ -538,11 +436,6 @@
         "month": "1",
         "day": "30"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/01/30/flyktninger-fra-ukraina/' target='_parent'>Flyktninger fra Ukraina</a>",
         "text": "Oppdatert statistikk om ukrainere i Norge."
@@ -563,11 +456,6 @@
         "year": "2024",
         "month": "4",
         "day": "11"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/01/30/flyktninger-fra-ukraina/' target='_parent'>Flyktninger fra Ukraina</a>",
@@ -590,11 +478,6 @@
         "month": "12",
         "day": "12"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/12/12/utdelinger-fra-kulturminnefondet/' target='_parent'>Utdelinger fra Kulturminnefondet</a>",
         "text": "Her er oversikten over hvem som har fått penger fra fondet siden 2022."
@@ -615,11 +498,6 @@
         "year": "2024",
         "month": "11",
         "day": "26"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/11/26/usikret-gjeld/' target='_parent'>Nordmenns usikrede gjeld</a>",
@@ -642,11 +520,6 @@
         "month": "11",
         "day": "21"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/11/26/usikret-gjeld/' target='_parent'>Nordmenns usikrede gjeld</a>",
         "text": "Oppdatert gjeldsstatistikk"
@@ -667,11 +540,6 @@
         "year": "2024",
         "month": "6",
         "day": "20"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/06/20/lotto-regnskapet/' target='_parent'>Lotto-regnskapet</a>",
@@ -694,11 +562,6 @@
         "month": "6",
         "day": "20"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/06/20/titanic-sank/' target='_parent'>Titanics norske passasjerer</a>",
         "text": "Disse 31 nordmennene opplevde verdens mest kjente forlis."
@@ -719,11 +582,6 @@
         "year": "2026",
         "month": "1",
         "day": "6"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "Eldrebølgen og Datawrapper",
@@ -746,11 +604,6 @@
         "month": "3",
         "day": "24"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "Bruk miljøinformasjonsloven",
         "text": ""
@@ -771,11 +624,6 @@
         "year": "2026",
         "month": "2",
         "day": "3"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "Bondepakken II",
@@ -798,11 +646,6 @@
         "month": "2",
         "day": "5"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "Bondepakken III",
         "text": ""
@@ -823,11 +666,6 @@
         "year": "2026",
         "month": "2",
         "day": "10"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "Bondepakken IV",
@@ -850,11 +688,6 @@
         "month": "3",
         "day": "3"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "Landbruk og sårbarhet",
         "text": ""
@@ -875,11 +708,6 @@
         "year": "2026",
         "month": "3",
         "day": "10"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "Legemangel i distriktene",
@@ -902,11 +730,6 @@
         "month": "3",
         "day": "16"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "Kostra-knuseren",
         "text": "KI-verktøy som hjelper deg å forstå og finne saker i Kostra-tallene."
@@ -927,11 +750,6 @@
         "year": "2026",
         "month": "3",
         "day": "17"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "Klimaverksted",
@@ -954,11 +772,6 @@
         "month": "3",
         "day": "27"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "Bønder og økonomi",
         "text": "Møte i Trøndelag med lokale aviser."
@@ -980,11 +793,6 @@
         "month": "8",
         "day": "11"
       },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
-      },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/08/11/slik-fordeler-kjonnene-seg-i-videregaende-skole/' target='_parent'>Kjønnsfordeling på videregående</a>",
         "text": "Historiske tall fra 2012 til 2026"
@@ -1005,11 +813,6 @@
         "year": "2026",
         "month": "9",
         "day": "23"
-      },
-      "end_date": {
-        "year": "",
-        "month": "",
-        "day": ""
       },
       "text": {
         "headline": "Slik knar du saker ut av Samarbeidsdeskens pakker, del II",
