@@ -222,56 +222,6 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "8",
-        "day": "18",
-        "hour": 13,
-        "minute": 0,
-        "second": 0
-      },
-      "text": {
-        "headline": "Medisinering i kommunene",
-        "text": "Nye data om forskjeller i Helse-Norge."
-      },
-      "display_date": "18. august 2026 kl. 13:00 - 14:00",
-      "group": "Verksted",
-      "background": {
-        "color": "#4e7fc0"
-      }
-    },
-    {
-      "media": {
-        "url": "",
-        "credit": "",
-        "caption": "",
-        "thumbnail": ""
-      },
-      "start_date": {
-        "year": "2026",
-        "month": "8",
-        "day": "25",
-        "hour": 13,
-        "minute": 0,
-        "second": 0
-      },
-      "text": {
-        "headline": "Vi lanserer Tilsynsbasen",
-        "text": "Dypdykk i data hos Arbeidstilsynet"
-      },
-      "display_date": "25. august 2026 kl. 13:00 - 14:00",
-      "group": "Verksted",
-      "background": {
-        "color": "#4e7fc0"
-      }
-    },
-    {
-      "media": {
-        "url": "",
-        "credit": "",
-        "caption": "",
-        "thumbnail": ""
-      },
-      "start_date": {
         "year": "2025",
         "month": "12",
         "day": "19"
@@ -805,6 +755,56 @@
         "headline": "<a href='https://samarbeidsdesken.no/2026/08/11/slik-fordeler-kjonnene-seg-i-videregaende-skole/' target='_parent'>Kjønnsfordeling på videregående</a>",
         "text": "Historiske tall fra 2012 til 2026"
       },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "8",
+        "day": "18",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Verksted: Forskjeller i medisinering i kommunene",
+        "text": "Samarbeidsdesken og NRK har sett nærmere på medisinering i kommunene og vil dele funnene med lokalavisene.\n\nBli med via Google Meet: https://meet.google.com/mae-ssip-cfr\n"
+      },
+      "display_date": "18. august 2026 kl. 13:00",
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "8",
+        "day": "25",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Verksted: Vi lanserer den store tilsynsbasen",
+        "text": "Bli med på et dypdykk i store mengder data fra Arbeidstilsynet. \nMed eksempler fra et par lokalaviser.\n\nBli med via Google Meet: https://meet.google.com/eeb-qidu-nhs\n"
+      },
+      "display_date": "25. august 2026 kl. 13:00",
       "group": "Verksted",
       "background": {
         "color": "#4e7fc0"
