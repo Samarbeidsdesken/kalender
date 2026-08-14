@@ -228,12 +228,16 @@
       "start_date": {
         "year": "2026",
         "month": "8",
-        "day": "18"
+        "day": "18",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
       },
       "text": {
         "headline": "Medisinering i kommunene",
         "text": "Nye data om forskjeller i Helse-Norge."
       },
+      "display_date": "18. august 2026 kl. 13:00 - 14:00",
       "group": "Verksted",
       "background": {
         "color": "#4e7fc0"
@@ -249,12 +253,16 @@
       "start_date": {
         "year": "2026",
         "month": "8",
-        "day": "25"
+        "day": "25",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
       },
       "text": {
         "headline": "Vi lanserer Tilsynsbasen",
         "text": "Dypdykk i data hos Arbeidstilsynet"
       },
+      "display_date": "25. august 2026 kl. 13:00 - 14:00",
       "group": "Verksted",
       "background": {
         "color": "#4e7fc0"
