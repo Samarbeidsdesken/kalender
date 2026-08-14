@@ -769,13 +769,19 @@
       },
       "start_date": {
         "year": "2026",
-        "month": "5",
-        "day": "11"
+        "month": "11",
+        "day": "5"
       },
       "text": {
         "headline": "Lokal & digital",
         "text": "LLA arrangerer årets Lokal & digital-konferanse på Flesland i Bergen. Hovedtema for årets samling er KI i lokalavisene."
       },
+      "end_date": {
+        "year": "2026",
+        "month": "11",
+        "day": "6"
+      },
+      "display_date": "5. november 2026 - 6. november 2026",
       "group": "Konferanse",
       "background": {
         "color": "#4e7fc0"
