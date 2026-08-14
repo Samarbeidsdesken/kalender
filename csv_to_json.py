@@ -3,10 +3,6 @@
     Currently inflexible about time formats: if "Time" or "End Time" are included, values must
     be in 24-hour time and must include hours, minutes, and seconds. Milliseconds are not 
     supported. Adjust the time format string in populate time if necessary.
-    Minimal input checking is conducted besides time formats. Values for the "Background" column
-    are treated as URLs if they begin with http or https; otherwise they are treated by colors. 
-    If you are trying to use this with other kinds of URLs, you'll need to adjust the pattern test.
-    Otherwise, check against the JSON documentation at http://timeline.knightlab.com/docs/json-format.html
 """
 import json, csv
 import sys
@@ -33,7 +29,6 @@ HEADERS = [
 'Background',
 ]
 
-
 def populate_time(time_str, target_dict):
     try:
         parsed = datetime.strptime(time_str, '%H:%M:%S')
@@ -43,8 +38,7 @@ def populate_time(time_str, target_dict):
     except ValueError:
         print(f"Invalid time string: {time_str}; must use %H:%M:%S format")
 
-
-def main(csv_filename,json_filename=None):
+def main(csv_filename, json_filename=None):
     print(f"Leser data fra {csv_filename}")
     out = {
         'events': []
@@ -53,7 +47,7 @@ def main(csv_filename,json_filename=None):
     # Norske måneder for å bygge den pene dato-strengen
     norske_maaneder = ["", "januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"]
 
-    with open(csv_filename) as f:
+    with open(csv_filename, encoding='utf-8-sig') as f:
         r = csv.DictReader(f)
         for csv_row in r:
             json_row = {
@@ -76,46 +70,56 @@ def main(csv_filename,json_filename=None):
             
             if csv_row['Time']:
                 populate_time(csv_row['Time'], json_row['start_date'])
-                
-            if csv_row['Display Date']:
+
+            # Fanger opp manuelt satt Display Date fra regnearket
+            if csv_row.get('Display Date'):
                 json_row['start_date']['display_date'] = csv_row['Display Date']
 
-            # --- SLUTT DATO --- (Opprettes kun hvis det faktisk finnes data!)
+            # --- SLUTT DATO ---
             if csv_row['End Year'] or csv_row['End Time']:
                 json_row['end_date'] = {}
                 if csv_row['End Year']: json_row['end_date']['year'] = csv_row['End Year']
                 if csv_row['End Month']: json_row['end_date']['month'] = csv_row['End Month']
                 if csv_row['End Day']: json_row['end_date']['day'] = csv_row['End Day']
                 
-                # Feilrettet: Sjekker 'End Time', ikke 'Time'
                 if csv_row['End Time']:
                     populate_time(csv_row['End Time'], json_row['end_date'])
 
-            # --- LOGIKK: Samme dato, ulik tid ---
-            sjekk_samme_aar = (csv_row['Year'] == csv_row['End Year'])
-            sjekk_samme_mnd = (csv_row['Month'] == csv_row['End Month'])
-            sjekk_samme_dag = (csv_row['Day'] == csv_row['End Day'])
+            # --- LOGIKK: Skreddersydd visning av dato/tid ---
+            har_start_dato = bool(csv_row['Year'] and csv_row['Month'] and csv_row['Day'])
+            har_slutt_dato = bool(csv_row['End Year'] and csv_row['End Month'] and csv_row['End Day'])
             
-            # Hvis datoen er eksakt lik (og ikke bare blank):
-            if sjekk_samme_aar and sjekk_samme_mnd and sjekk_samme_dag and csv_row['Year']:
-                if csv_row['Time'] and csv_row['End Time'] and csv_row['Time'] != csv_row['End Time']:
-                    
-                    # Finn norsk månedsnavn
-                    try:
-                        m_navn = norske_maaneder[int(csv_row['Month'])]
-                    except (ValueError, IndexError):
-                        m_navn = csv_row['Month']
+            # Bare overstyr hvis regnearket IKKE allerede har fylt inn "Display Date" manuelt
+            if har_start_dato and har_slutt_dato and not csv_row.get('Display Date'):
+                try:
+                    start_mnd = norske_maaneder[int(csv_row['Month'])]
+                    slutt_mnd = norske_maaneder[int(csv_row['End Month'])]
+                except (ValueError, IndexError):
+                    start_mnd = csv_row['Month']
+                    slutt_mnd = csv_row['End Month']
+
+                start_tid = f" kl. {':'.join(csv_row['Time'].split(':')[:2])}" if csv_row['Time'] else ""
+                slutt_tid = f" kl. {':'.join(csv_row['End Time'].split(':')[:2])}" if csv_row['End Time'] else ""
+
+                samme_dato = (csv_row['Year'] == csv_row['End Year'] and 
+                              csv_row['Month'] == csv_row['End Month'] and 
+                              csv_row['Day'] == csv_row['End Day'])
+
+                if samme_dato:
+                    if csv_row['Time'] and csv_row['End Time'] and csv_row['Time'] != csv_row['End Time']:
+                        # Samme dag, ulik tid: "14. august 2026 kl. 13:30 - 14:00"
+                        slutt_tid_ren = ":".join(csv_row['End Time'].split(":")[:2])
+                        json_row['start_date']['display_date'] = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid} - {slutt_tid_ren}"
                         
-                    # Kutter vekk sekunder (f.eks "13:00:00" -> "13:00")
-                    start_tid = ":".join(csv_row['Time'].split(":")[:2])
-                    slutt_tid = ":".join(csv_row['End Time'].split(":")[:2])
+                        # Sletter slutt-dato slik at den ikke "dobbel-rendrer" visningen for korte timer
+                        if 'end_date' in json_row:
+                            del json_row['end_date']
+                else:
+                    # Ulik dag: "14. august 2026 kl. 13:30 - 15. august 2026 kl. 14:00"
+                    start_str = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid}"
+                    slutt_str = f"{csv_row['End Day']}. {slutt_mnd} {csv_row['End Year']}{slutt_tid}"
                     
-                    # Overstyrer visningen i TimelineJS til nøyaktig det formatet du ba om
-                    json_row['start_date']['display_date'] = f"{csv_row['Day']}. {m_navn} {start_tid} - {slutt_tid}"
-                    
-                    # Sletter slutt-datoen fra JSON-en slik at TimelineJS ikke prøver å rendre to tider!
-                    if 'end_date' in json_row:
-                        del json_row['end_date']
+                    json_row['start_date']['display_date'] = f"{start_str} - {slutt_str}"
 
             # type, group, background
             json_row['group'] = csv_row['Group']
@@ -133,11 +137,13 @@ def main(csv_filename,json_filename=None):
                 out['events'].append(json_row)
             
     if json_filename:
-        json.dump(out,open(json_filename,'w', encoding="utf-8"), indent=2, ensure_ascii=False)
+        # Lagrer med trygg UTF-8 encoding for å håndtere norske tegn
+        with open(json_filename, 'w', encoding="utf-8") as f_out:
+            json.dump(out, f_out, indent=2, ensure_ascii=False)
     else:
-        json.dump(out,sys.stdout,indent=2)
+        json.dump(out, sys.stdout, indent=2, ensure_ascii=False)
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print(f"Usage: {sys.argv[0]} input_filename.csv [output_filename.json]\nIf output_filename is not specified, will dump to standard out") 
-    main(*sys.argv[1:]) 
+    main(*sys.argv[1:])
