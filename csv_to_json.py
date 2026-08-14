@@ -71,7 +71,7 @@ def main(csv_filename, json_filename=None):
             if csv_row['Time']:
                 populate_time(csv_row['Time'], json_row['start_date'])
 
-            # Fanger opp manuelt satt Display Date fra regnearket (Endret til root-nivå)
+            # Fanger opp manuelt satt Display Date fra regnearket
             if csv_row.get('Display Date'):
                 json_row['display_date'] = csv_row['Display Date']
 
@@ -90,35 +90,42 @@ def main(csv_filename, json_filename=None):
             har_slutt_dato = bool(csv_row['End Year'] and csv_row['End Month'] and csv_row['End Day'])
             
             # Bare overstyr hvis regnearket IKKE allerede har fylt inn "Display Date" manuelt
-            if har_start_dato and har_slutt_dato and not csv_row.get('Display Date'):
+            if har_start_dato and not csv_row.get('Display Date'):
                 try:
                     start_mnd = norske_maaneder[int(csv_row['Month'])]
-                    slutt_mnd = norske_maaneder[int(csv_row['End Month'])]
                 except (ValueError, IndexError):
                     start_mnd = csv_row['Month']
-                    slutt_mnd = csv_row['End Month']
 
                 start_tid = f" kl. {':'.join(csv_row['Time'].split(':')[:2])}" if csv_row['Time'] else ""
-                slutt_tid = f" kl. {':'.join(csv_row['End Time'].split(':')[:2])}" if csv_row['End Time'] else ""
 
-                samme_dato = (csv_row['Year'] == csv_row['End Year'] and 
-                              csv_row['Month'] == csv_row['End Month'] and 
-                              csv_row['Day'] == csv_row['End Day'])
-
-                if samme_dato:
-                    if csv_row['Time'] and csv_row['End Time'] and csv_row['Time'] != csv_row['End Time']:
-                        slutt_tid_ren = ":".join(csv_row['End Time'].split(":")[:2])
-                        # Lagret på rot-nivået i stedet for i start_date
-                        json_row['display_date'] = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid} - {slutt_tid_ren}"
+                if har_slutt_dato:
+                    try:
+                        slutt_mnd = norske_maaneder[int(csv_row['End Month'])]
+                    except (ValueError, IndexError):
+                        slutt_mnd = csv_row['End Month']
                         
-                        if 'end_date' in json_row:
-                            del json_row['end_date']
-                else:
-                    start_str = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid}"
-                    slutt_str = f"{csv_row['End Day']}. {slutt_mnd} {csv_row['End Year']}{slutt_tid}"
-                    
-                    # Lagret på rot-nivået i stedet for i start_date
-                    json_row['display_date'] = f"{start_str} - {slutt_str}"
+                    slutt_tid = f" kl. {':'.join(csv_row['End Time'].split(':')[:2])}" if csv_row['End Time'] else ""
+
+                    samme_dato = (csv_row['Year'] == csv_row['End Year'] and 
+                                  csv_row['Month'] == csv_row['End Month'] and 
+                                  csv_row['Day'] == csv_row['End Day'])
+
+                    if samme_dato:
+                        if csv_row['Time'] and csv_row['End Time'] and csv_row['Time'] != csv_row['End Time']:
+                            slutt_tid_ren = ":".join(csv_row['End Time'].split(":")[:2])
+                            json_row['display_date'] = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid} - {slutt_tid_ren}"
+                            
+                            if 'end_date' in json_row:
+                                del json_row['end_date']
+                    else:
+                        start_str = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid}"
+                        slutt_str = f"{csv_row['End Day']}. {slutt_mnd} {csv_row['End Year']}{slutt_tid}"
+                        
+                        json_row['display_date'] = f"{start_str} - {slutt_str}"
+                
+                # --- NY LOGIKK: Bare startdato, med tidspunkt ---
+                elif csv_row['Time']:
+                    json_row['display_date'] = f"{csv_row['Day']}. {start_mnd} {csv_row['Year']}{start_tid}"
 
             # type, group, background
             json_row['group'] = csv_row['Group']
