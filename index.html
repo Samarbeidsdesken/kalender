@@ -59,9 +59,13 @@
                       targetIndex = data.events.length - 1 + offset;
                   }
                 
+                // 1. Vi lager en sti som går direkte til no.json, legger på tidsstempelet, 
+                // og vi lurer scriptet ved å la strengen slutte på ".json"
+                var sprakFil = "timeline3/js/locale/no.json?t=" + timestamp + "&dummy=.json";
+
                 // 2. Endre options1 til å bruke variabelen i stedet for tekststrengen "no"
                 var options1 = {
-                    language: "norsk", // <-- Endringen skjer her
+                    language: sprakFil, // <-- Endringen skjer her
                     timenav_position: "top",
                     height: 900,
                     timenav_height_percentage: 30,
