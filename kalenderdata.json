@@ -861,6 +861,31 @@
       "background": {
         "color": "#4e7fc0"
       }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "10",
+        "day": "6",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Energi og Klima deler innhold med lokalavisene",
+        "text": "Energi og Klima og LLA har en avtale om deling av klimastoff som kan brukes kostnadsfritt av lokalavisene. På dette webinaret får du mer informasjon om hvordan du finner og bruker stoffet. Med ansvarlig redaktør Ine Scwebs i Energi og Klima.\n\nBli med via Google Meet: https://meet.google.com/tov-pcxp-vrt\n"
+      },
+      "display_date": "6. oktober 2026 kl. 13:00",
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
     }
   ]
 }
