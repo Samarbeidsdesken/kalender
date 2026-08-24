@@ -797,6 +797,27 @@
       "start_date": {
         "year": "2026",
         "month": "8",
+        "day": "18"
+      },
+      "text": {
+        "headline": "Verksted: ADHD-medisinering",
+        "text": "Sneak peak på den kommende pakken!"
+      },
+      "group": "Verksted",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "8",
         "day": "25",
         "hour": 13,
         "minute": 0,
