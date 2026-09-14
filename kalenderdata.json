@@ -843,17 +843,17 @@
       "start_date": {
         "year": "2026",
         "month": "9",
-        "day": "8",
+        "day": "15",
         "hour": 13,
         "minute": 0,
         "second": 0
       },
       "text": {
-        "headline": "Verksted: Vi presenterer tilsynsbasen",
-        "text": "Bli med på et dypdykk i store mengder data fra Arbeidstilsynet. \nMed eksempler fra et par lokalaviser.\n\nBli med via Google Meet: https://meet.google.com/xyg-mbkm-fvf\n"
+        "headline": "Arbeidstilsynbasen: Vi hjelper deg å komme i gang!",
+        "text": "Samarbeidsdesken hjelper deg i gang med den nye researchpakken. Se deg gjerne ut en bedrift, tilsyn eller tema og send det til <a href=\"mailto:post@samarbeidsdesken.no\" target=\"_blank\">post@samarbeidsdesken.no</a> før møtet slik at vi kan stille godt forberedt. Er du usikker på hva som er en god sak? I møtet kan vi også hjelpe til med å finne ut hva som er interessant. <br><br>Arbeidstilsynsbasen finner du på <a href=\"http://samarbeidsdesken.no\" target=\"_blank\">samarbeidsdesken.no</a>.<br><br>Etter dette møtet har du: <br><ul><li>Søkt innsyn hos Arbeidstilsynet og andre myndigheter. <br></li><li>Laget en mulig kildeliste.</li><li>Satt noen datoer for framdrift. </li></ul>\n\nBli med via Google Meet: https://meet.google.com/yrj-pugs-try\n"
       },
-      "display_date": "8. september 2026 kl. 13:00",
-      "group": "Verksted",
+      "display_date": "15. september 2026 kl. 13:00",
+      "group": "Nettmøte",
       "background": {
         "color": "#4e7fc0"
       }
@@ -892,6 +892,56 @@
       },
       "start_date": {
         "year": "2026",
+        "month": "9",
+        "day": "24",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Presentasjon av arbeidstilsynsbasen",
+        "text": "Ny mulighet for en første introduksjon til arbeidstilsynsbasen. \n\nBli med på et dypdykk i store mengder data fra Arbeidstilsynet. Med eksempler fra et par lokalaviser.\n\nBli med via Google Meet: https://meet.google.com/sfx-mrmp-peb\n"
+      },
+      "display_date": "24. september 2026 kl. 13:00",
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "10",
+        "day": "1",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Arbeidstilsynbasen: Vi hjelper deg å komme i gang!",
+        "text": "<p>Samarbeidsdesken hjelper deg i gang med den nye researchpakken. Se deg gjerne ut en bedrift, tilsyn eller tema og send det til <a href=\"mailto:post@samarbeidsdesken.no\" target=\"_blank\"><u>post@samarbeidsdesken.no</u></a> før møtet slik at vi kan stille godt forberedt. Er du usikker på hva som er en god sak? I møtet kan vi også hjelpe til med å finne ut hva som er interessant. <br><br>Arbeidstilsynsbasen finner du på <a href=\"http://samarbeidsdesken.no\" target=\"_blank\"><u>samarbeidsdesken.no</u></a>.<br><br>Etter dette møtet har du: <br></p><ul><li>Søkt innsyn hos Arbeidstilsynet og andre myndigheter. <br></li><li>Laget en mulig kildeliste.</li><li>Satt noen datoer for framdrift. </li></ul>\n\nBli med via Google Meet: https://meet.google.com/ezc-ivzj-aou\n"
+      },
+      "display_date": "1. oktober 2026 kl. 13:00",
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
         "month": "10",
         "day": "6",
         "hour": 13,
@@ -903,6 +953,81 @@
         "text": "Energi og Klima og LLA har en avtale om deling av klimastoff som kan brukes kostnadsfritt av lokalavisene. På dette webinaret får du mer informasjon om hvordan du finner og bruker stoffet. Med ansvarlig redaktør Ine Scwebs i Energi og Klima.\n\nBli med via Google Meet: https://meet.google.com/tov-pcxp-vrt\n"
       },
       "display_date": "6. oktober 2026 kl. 13:00",
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "10",
+        "day": "13",
+        "hour": 13,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Arbeidstilsynsbasen: Hvem bryter loven gang på gang?",
+        "text": "I dette verkstedet tar vi et dypdykk i historikken til Arbeidstilsynet for å finne  personer som gjentatte ganger bryter arbeidsmiljøregelverket.<br><br>Er det en gjenganger i ditt dekningsområde? Ta en kikk på gjengangers-søket i researchpakken. Researchpakken finner du <a href=\"https://samarbeidsdesken.no/2026/09/04/slik-sjekkes-norske-bedrifter/\">her</a>.\n\nBli med via Google Meet: https://meet.google.com/ffy-pvys-zxv\n"
+      },
+      "display_date": "13. oktober 2026 kl. 13:00",
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "10",
+        "day": "27",
+        "hour": 11,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Presentasjon av arbeidstilsynsbasen",
+        "text": "Ny mulighet for en første introduksjon til arbeidstilsynsbasen. Bli med på et dypdykk i store mengder data fra Arbeidstilsynet. Med eksempler fra et par lokalaviser.\n\nBli med via Google Meet: https://meet.google.com/ibh-wcam-wxo\n"
+      },
+      "display_date": "27. oktober 2026 kl. 11:00",
+      "group": "Nettmøte",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2026",
+        "month": "11",
+        "day": "3",
+        "hour": 11,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Arbeidstilsynbasen: Vi hjelper deg å komme i gang!",
+        "text": "<p dir=\"ltr\">Samarbeidsdesken hjelper deg i gang med den nye researchpakken. Se deg gjerne ut en bedrift, tilsyn eller tema og send det til post@samarbeidsdesken.no før møtet. I møtet kan vi også hjelpe til med å finne ut hva som er interessant i ditt dekningsområde.</p>\n\nBli med via Google Meet: https://meet.google.com/qoh-dhms-ysh\n"
+      },
+      "display_date": "3. november 2026 kl. 11:00",
       "group": "Nettmøte",
       "background": {
         "color": "#4e7fc0"
