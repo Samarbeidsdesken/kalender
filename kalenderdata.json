@@ -8,9 +8,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "8",
-        "day": "11"
+        "year": "1786406400"
       },
       "text": {
         "headline": "Slik knar du saker ut av Samarbeidsdeskens pakker",
@@ -29,9 +27,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "8",
-        "day": "14",
+        "year": "1786665600",
         "hour": 13,
         "minute": 30,
         "second": 0
@@ -40,7 +36,12 @@
         "headline": "Slik når jeg de unge",
         "text": "Xueqi Pang er journalist og sosiale medier-reporter i VG. Hun jobber spesielt med å nå unge målgrupper, og er opptatt av å finne unge kilder og vinklinger som engasjerer unge. I dag deler hun sine beste tips for hvordan lokalaviser kan nå flere unge. Kl. 13:30-14:00."
       },
-      "display_date": "14. august 2026 kl. 13:30 - 14:00",
+      "end_date": {
+        "year": "1786665600",
+        "hour": 14,
+        "minute": 0,
+        "second": 0
+      },
       "group": "Nettmøte",
       "background": {
         "color": "#4e7fc0"
@@ -54,9 +55,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "7",
-        "day": "1"
+        "year": "1782864000"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/07/01/hvor-kom-campinggjestene-fra-i-fjor/' target='_parent'>Hvor kom campinggjestene fra?</a>",
@@ -75,9 +74,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "6",
-        "day": "17"
+        "year": "1781654400"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/06/17/fire-av-ti-flyktninger-gar-rett-ut-i-jobb/' target='_parent'>Flere flyktninger får jobb</a>",
@@ -96,9 +93,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "6",
-        "day": "4"
+        "year": "1780531200"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/06/04/sjekk-din-kommune-her-kan-du-drikke-ol-under-fotball-vm-2/' target='_parent'>Disse kommunene åpner ølkranene under VM</a>",
@@ -117,9 +112,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "5",
-        "day": "22"
+        "year": "1779408000"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/05/22/faerre-selvmord-i-2025/' target='_parent'>Færre selvmord i 2025</a>",
@@ -138,9 +131,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "4",
-        "day": "21"
+        "year": "1776729600"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/04/21/naturskader-koster/' target='_parent'>Dette koster naturskadene</a>",
@@ -159,9 +150,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "4",
-        "day": "13"
+        "year": "1776038400"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/04/13/drivstoffguiden/' target='_parent'>Drivstoffguiden</a>",
@@ -180,9 +169,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "1",
-        "day": "29"
+        "year": "1769644800"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/01/29/norske-bonder/' target='_parent'>Norske bønder</a>",
@@ -201,9 +188,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "3",
-        "day": "19"
+        "year": "1773878400"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/01/19/helsependlere/' target='_parent'>Helsependlerne</a>",
@@ -222,9 +207,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "12",
-        "day": "19"
+        "year": "1766102400"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/anmeldte-lovbrudd/' target='_parent'>Anmeldte lovbrudd</a>",
@@ -243,9 +226,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "12",
-        "day": "19"
+        "year": "1766102400"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/eldrebolgen-og-vikarer-pa-sykehjem/' target='_parent'>Eldrebølgen og vikarer på sykehjem</a>",
@@ -264,9 +245,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "8",
-        "day": "29"
+        "year": "1756425600"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/12/19/eldrebolgen-og-vikarer-pa-sykehjem/' target='_parent'>Farlig å bli gammel på bygda</a>",
@@ -285,9 +264,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "11",
-        "day": "20"
+        "year": "1763596800"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/11/20/unge-ufore/' target='_parent'>Unge uføre</a>",
@@ -306,9 +283,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "10",
-        "day": "16"
+        "year": "1760572800"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/10/16/valget-2025/' target='_parent'>Valget 2025: Flere unge stemte</a>",
@@ -327,9 +302,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "6",
-        "day": "26"
+        "year": "1750896000"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/10/16/valget-2025/' target='_parent'>Se valgstatistikk fra Kommune-Norge</a>",
@@ -348,9 +321,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "5",
-        "day": "22"
+        "year": "1747872000"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/05/22/tilrettelagt-opplaering-og-autisme/' target='_parent'>Tilrettelagt opplæring og autisme</a>",
@@ -369,9 +340,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "4",
-        "day": "1"
+        "year": "1743465600"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/04/01/ungdomskriminalitet/' target='_parent'>Ungdomskriminaliteten øker</a>",
@@ -390,9 +359,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "1",
-        "day": "30"
+        "year": "1738195200"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/01/30/flyktninger-fra-ukraina/' target='_parent'>Flyktninger fra Ukraina</a>",
@@ -411,9 +378,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2024",
-        "month": "4",
-        "day": "11"
+        "year": "1712793600"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2025/01/30/flyktninger-fra-ukraina/' target='_parent'>Flyktninger fra Ukraina</a>",
@@ -432,9 +397,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2024",
-        "month": "12",
-        "day": "12"
+        "year": "1733961600"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/12/12/utdelinger-fra-kulturminnefondet/' target='_parent'>Utdelinger fra Kulturminnefondet</a>",
@@ -453,9 +416,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2024",
-        "month": "11",
-        "day": "26"
+        "year": "1732579200"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/11/26/usikret-gjeld/' target='_parent'>Nordmenns usikrede gjeld</a>",
@@ -474,9 +435,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2025",
-        "month": "11",
-        "day": "21"
+        "year": "1763683200"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/11/26/usikret-gjeld/' target='_parent'>Nordmenns usikrede gjeld</a>",
@@ -495,9 +454,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2024",
-        "month": "6",
-        "day": "20"
+        "year": "1718841600"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/06/20/lotto-regnskapet/' target='_parent'>Lotto-regnskapet</a>",
@@ -516,9 +473,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2024",
-        "month": "6",
-        "day": "20"
+        "year": "1718841600"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2024/06/20/titanic-sank/' target='_parent'>Titanics norske passasjerer</a>",
@@ -537,9 +492,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "1",
-        "day": "6"
+        "year": "1767657600"
       },
       "text": {
         "headline": "Eldrebølgen og Datawrapper",
@@ -558,9 +511,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "3",
-        "day": "24"
+        "year": "1774310400"
       },
       "text": {
         "headline": "Bruk miljøinformasjonsloven",
@@ -579,9 +530,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "2",
-        "day": "3"
+        "year": "1770076800"
       },
       "text": {
         "headline": "Bondepakken II",
@@ -600,9 +549,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "2",
-        "day": "5"
+        "year": "1770249600"
       },
       "text": {
         "headline": "Bondepakken III",
@@ -621,9 +568,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "2",
-        "day": "10"
+        "year": "1770681600"
       },
       "text": {
         "headline": "Bondepakken IV",
@@ -642,9 +587,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "3",
-        "day": "3"
+        "year": "1772496000"
       },
       "text": {
         "headline": "Landbruk og sårbarhet",
@@ -663,9 +606,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "3",
-        "day": "10"
+        "year": "1773100800"
       },
       "text": {
         "headline": "Legemangel i distriktene",
@@ -684,9 +625,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "3",
-        "day": "16"
+        "year": "1773619200"
       },
       "text": {
         "headline": "Kostra-knuseren",
@@ -705,9 +644,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "3",
-        "day": "17"
+        "year": "1773705600"
       },
       "text": {
         "headline": "Klimaverksted",
@@ -726,9 +663,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "3",
-        "day": "27"
+        "year": "1774569600"
       },
       "text": {
         "headline": "Bønder og økonomi",
@@ -747,9 +682,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "8",
-        "day": "11"
+        "year": "1786406400"
       },
       "text": {
         "headline": "<a href='https://samarbeidsdesken.no/2026/08/11/slik-fordeler-kjonnene-seg-i-videregaende-skole/' target='_parent'>Kjønnsfordeling på videregående</a>",
@@ -768,9 +701,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "11",
-        "day": "5"
+        "year": "1793836800"
       },
       "text": {
         "headline": "Lokal & digital",
@@ -781,7 +712,6 @@
         "month": "11",
         "day": "6"
       },
-      "display_date": "5. november 2026 - 6. november 2026",
       "group": "Konferanse",
       "background": {
         "color": "#4e7fc0"
@@ -795,9 +725,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "8",
-        "day": "18"
+        "year": "1787011200"
       },
       "text": {
         "headline": "Verksted: ADHD-medisinering",
@@ -816,9 +744,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "9",
-        "day": "10",
+        "year": "1788998400",
         "hour": 10,
         "minute": 0,
         "second": 0
@@ -827,7 +753,12 @@
         "headline": "Norge Rundt 50 år og Klagemuren",
         "text": "En skattkiste med videoinnhold, et uvurderlig innsynsverktøy: Sett av en halvtime, dette blir nyttig!"
       },
-      "display_date": "10. september 2026 kl. 10:00 - 10:30",
+      "end_date": {
+        "year": "1788998400",
+        "hour": 10,
+        "minute": 30,
+        "second": 0
+      },
       "group": "Nettmøte",
       "background": {
         "color": "#4e7fc0"
@@ -841,9 +772,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2027",
-        "month": "1",
-        "day": "4",
+        "year": "1799020800",
         "hour": 10,
         "minute": 0,
         "second": 0
@@ -852,8 +781,7 @@
         "headline": "Idémøte",
         "text": "Samarbeidsdesken og/eller Sujo og/eller referansegruppe"
       },
-      "display_date": "4. januar 2027 kl. 10:00",
-      "group": "",
+      "group": "Møte",
       "background": {
         "color": "#4e7fc0"
       }
@@ -866,9 +794,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2027",
-        "month": "1",
-        "day": "8",
+        "year": "1799366400",
         "hour": 10,
         "minute": 0,
         "second": 0
@@ -877,8 +803,7 @@
         "headline": "Oppstartsverksted",
         "text": "Maksimums- og minimusmål. Hvor mange når vi med denne saken? Hvor viktig er den?"
       },
-      "display_date": "8. januar 2027 kl. 10:00",
-      "group": "",
+      "group": "Møte",
       "background": {
         "color": "#4e7fc0"
       }
@@ -891,24 +816,21 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2027",
-        "month": "1",
-        "day": "9",
+        "year": "1799452800",
         "hour": 10,
         "minute": 0,
         "second": 0
       },
       "text": {
-        "headline": "Midtverksted",
-        "text": "Hvor langt er vi kommet? Hva gjenstår?"
+        "headline": "Samarbeidsdesken researcher",
+        "text": ""
       },
       "end_date": {
         "year": "2027",
         "month": "1",
         "day": "30"
       },
-      "display_date": "9. januar 2027 kl. 10:00 - 30. januar 2027",
-      "group": "",
+      "group": "Møte",
       "background": {
         "color": "#4e7fc0"
       }
@@ -921,15 +843,13 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2027",
-        "month": "2",
-        "day": "28"
+        "year": "1803772800"
       },
       "text": {
         "headline": "Linje for linje",
         "text": "Er vi trygge nå?"
       },
-      "group": "",
+      "group": "Møte",
       "background": {
         "color": "#4e7fc0"
       }
@@ -942,9 +862,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2027",
-        "month": "3",
-        "day": "5",
+        "year": "1804204800",
         "hour": 10,
         "minute": 0,
         "second": 0
@@ -953,8 +871,7 @@
         "headline": "Presentasjon og publisering av datapakken",
         "text": "Digitalt verksted. Alle redaksjoner invitert"
       },
-      "display_date": "5. mars 2027 kl. 10:00",
-      "group": "",
+      "group": "Datapakke",
       "background": {
         "color": "#4e7fc0"
       }
@@ -967,15 +884,13 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2027",
-        "month": "3",
-        "day": "6"
+        "year": "1804291200"
       },
       "text": {
         "headline": "Egen research i redaksjonene",
         "text": "Vi bistår ved behov."
       },
-      "group": "",
+      "group": "Hard jobbing",
       "background": {
         "color": "#4e7fc0"
       }
@@ -988,9 +903,7 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2027",
-        "month": "3",
-        "day": "20"
+        "year": "1805500800"
       },
       "text": {
         "headline": "Publiseringer",
@@ -1001,8 +914,46 @@
         "month": "6",
         "day": "30"
       },
-      "display_date": "20. mars 2027 - 30. juni 2027",
-      "group": "",
+      "group": "Datapakke",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "1804464000"
+      },
+      "text": {
+        "headline": "Idémøte",
+        "text": ""
+      },
+      "group": "Møte",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2027",
+        "month": "1"
+      },
+      "text": {
+        "headline": "Midtverksted",
+        "text": "Hvor langt er vi kommet? Hva gjenstår?"
+      },
+      "group": "Møte",
       "background": {
         "color": "#4e7fc0"
       }
