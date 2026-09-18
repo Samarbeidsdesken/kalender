@@ -841,19 +841,168 @@
         "thumbnail": ""
       },
       "start_date": {
-        "year": "2026",
-        "month": "9",
-        "day": "15",
-        "hour": 13,
+        "year": "2027",
+        "month": "1",
+        "day": "4",
+        "hour": 10,
         "minute": 0,
         "second": 0
       },
       "text": {
-        "headline": "Arbeidstilsynbasen: Vi hjelper deg å komme i gang!",
-        "text": "Samarbeidsdesken hjelper deg i gang med den nye researchpakken. Se deg gjerne ut en bedrift, tilsyn eller tema og send det til <a href=\"mailto:post@samarbeidsdesken.no\" target=\"_blank\">post@samarbeidsdesken.no</a> før møtet slik at vi kan stille godt forberedt. Er du usikker på hva som er en god sak? I møtet kan vi også hjelpe til med å finne ut hva som er interessant. <br><br>Arbeidstilsynsbasen finner du på <a href=\"http://samarbeidsdesken.no\" target=\"_blank\">samarbeidsdesken.no</a>.<br><br>Etter dette møtet har du: <br><ul><li>Søkt innsyn hos Arbeidstilsynet og andre myndigheter. <br></li><li>Laget en mulig kildeliste.</li><li>Satt noen datoer for framdrift. </li></ul>\n\nBli med via Google Meet: https://meet.google.com/yrj-pugs-try\n"
+        "headline": "Idémøte",
+        "text": "Samarbeidsdesken og/eller Sujo og/eller referansegruppe"
       },
-      "display_date": "15. september 2026 kl. 13:00",
-      "group": "Verksted",
+      "display_date": "4. januar 2027 kl. 10:00",
+      "group": "",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2027",
+        "month": "1",
+        "day": "8",
+        "hour": 10,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Oppstartsverksted",
+        "text": "Maksimums- og minimusmål. Hvor mange når vi med denne saken? Hvor viktig er den?"
+      },
+      "display_date": "8. januar 2027 kl. 10:00",
+      "group": "",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2027",
+        "month": "1",
+        "day": "9",
+        "hour": 10,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Midtverksted",
+        "text": "Hvor langt er vi kommet? Hva gjenstår?"
+      },
+      "end_date": {
+        "year": "2027",
+        "month": "1",
+        "day": "30"
+      },
+      "display_date": "9. januar 2027 kl. 10:00 - 30. januar 2027",
+      "group": "",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2027",
+        "month": "2",
+        "day": "28"
+      },
+      "text": {
+        "headline": "Linje for linje",
+        "text": "Er vi trygge nå?"
+      },
+      "group": "",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2027",
+        "month": "3",
+        "day": "5",
+        "hour": 10,
+        "minute": 0,
+        "second": 0
+      },
+      "text": {
+        "headline": "Presentasjon og publisering av datapakken",
+        "text": "Digitalt verksted. Alle redaksjoner invitert"
+      },
+      "display_date": "5. mars 2027 kl. 10:00",
+      "group": "",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2027",
+        "month": "3",
+        "day": "6"
+      },
+      "text": {
+        "headline": "Egen research i redaksjonene",
+        "text": "Vi bistår ved behov."
+      },
+      "group": "",
+      "background": {
+        "color": "#4e7fc0"
+      }
+    },
+    {
+      "media": {
+        "url": "",
+        "credit": "",
+        "caption": "",
+        "thumbnail": ""
+      },
+      "start_date": {
+        "year": "2027",
+        "month": "3",
+        "day": "20"
+      },
+      "text": {
+        "headline": "Publiseringer",
+        "text": ""
+      },
+      "end_date": {
+        "year": "2027",
+        "month": "6",
+        "day": "30"
+      },
+      "display_date": "20. mars 2027 - 30. juni 2027",
+      "group": "",
       "background": {
         "color": "#4e7fc0"
       }
